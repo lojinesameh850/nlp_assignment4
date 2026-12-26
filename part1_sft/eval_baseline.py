@@ -204,7 +204,7 @@ def evaluate_model(
 
     compute_dtype = (
         torch.bfloat16
-        if torch.cuda.is_available() and torch.cuda.is_bf16_supported()
+        if torch.cuda.is_available() and torch.cuda.get_device_capability(0)[0] >= 8
         else torch.float16
     )
     bnb_config = BitsAndBytesConfig(

@@ -1,0 +1,15 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+
+# Generated ML outputs & Drive downloads (share via Drive/HF Hub, not git)
+outputs/
+results/nlp_lab4_member1_handoff-*/
+nlp_lab4_member1_handoff-*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+wandb/

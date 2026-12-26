@@ -33,7 +33,7 @@ def get_compute_dtype() -> Any:
     """Use fp16 on Colab T4 (no native bf16), bf16 when hardware supports it."""
     import torch
 
-    if torch.cuda.is_available() and torch.cuda.is_bf16_supported():
+    if torch.cuda.is_available() and torch.cuda.get_device_capability(0)[0] >= 8:
         return torch.bfloat16
     return torch.float16
 

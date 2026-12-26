@@ -14,7 +14,7 @@ DPO_DATASET_NAME = "jondurbin/truthy-dpo-v0.1"
 # PDF Part I: any size above 2000 samples
 SFT_TRAIN_SAMPLES = 3000
 SFT_VAL_SAMPLES = 100
-SFT_EVAL_SAMPLES = 20
+SFT_EVAL_SAMPLES = 30
 
 # Custom system prompt for SFT & evaluation
 SYSTEM_PROMPT = (
